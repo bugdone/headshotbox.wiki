@@ -8,7 +8,7 @@ Headshot Box should start parsing the demos in the configured directory (parsing
 
 If something goes wrong you can inspect the log file (usually c:/Users/\<user>/.config/headshotbox/headshotbox.log) 
 
-### Setting up Steam OpenID
+### Steam OpenID
 
 If you choose to host Headshot Box so that other people can access it, you should set it up so that only you can change the settings or update the demo notes.
 
