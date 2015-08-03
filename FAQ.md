@@ -1,5 +1,3 @@
-# FAQ
-
 ### It doesn't work!
 If you find a bug, take a look at the [open issues](https://github.com/bugdone/headshotbox/issues). If it's not already reported, open a new one and attach the log.
 
