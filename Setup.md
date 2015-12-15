@@ -6,7 +6,7 @@ You should see an empty Player List. Go to Settings and edit the Demo directory.
 
 Headshot Box should start parsing the demos in the configured directory (parsing a demo takes a couple of seconds). As more demos get parsed, you should see some players popping up in the Player List (only players with more than 1 demo are displayed here).
 
-If something goes wrong you can inspect the log file (usually c:/Users/\<user>/.config/headshotbox/headshotbox.log) 
+If something goes wrong you can inspect the log file (see [Files](#files))
 
 ### Steam OpenID
 
@@ -18,3 +18,11 @@ Example: If you host Headshot Box at http://my-csgostats.com and your steamid64 
 
 `java -jar hsbox-0.8.0-standalone.jar --admin-steamid 76561198011111111 --openid-realm http://my-csgostats.com`
 
+### Files
+Headshot Box writes two files:
+* headshotbox.log
+* headshotbox.sqlite (contains configuration options, demo notes, demos data and cached data from Steam web API)
+
+Both files are located in $XDG_CONFIG_HOME/headshotbox. If $XDG_CONFIG_HOME is not set, the user home directory is used. Example:
+* _Windows_ c:/Users/\<user>/.config/headshotbox/
+* _Linux_ /home/\<user>/.config/headshotbox/
