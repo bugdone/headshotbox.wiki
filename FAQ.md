@@ -13,11 +13,11 @@ Player List only displays players with more than 1 demo. Headshot Box computes s
 #### Does it work with POV demos?
 No.
 
-#### Does it work with Valve/ESEA/FACEIT demos?
-Yep.
+#### Does it work with Valve/ESEA/FACEIT/CEVO demos?
+Yep. CEVO is barely really tested though.
 
-#### Does it work with CEVO demos?
-Nope (I don't use CEVO and CEVO doesn't allow demo downloads unless you pay or play so I didn't bother).
+#### Why I'm getting "Unknown demo type" when trying to parse demos?
+See [#65 (comment)](https://github.com/bugdone/headshotbox/issues/65#issuecomment-121368971)
 
 #### Why does the ESEA match page lists less assists than HeadshotBox?
 HeadshotBox counts all assists displayed in death notices. Valve awards assists more easily than ESEA (ie. you need to deal less damage to get it).
