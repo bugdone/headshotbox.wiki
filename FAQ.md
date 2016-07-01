@@ -8,7 +8,7 @@ If you're absolutely positively sure that you don't already have an instance of 
 It's either a bug or, if you're on Windows, you may have forgot to install [Visual C++ Redistributable Packages for VS 2013](http://download.microsoft.com/download/2/E/6/2E61CFA4-993B-4DD4-91DA-3737CD5CD6E3/vcredist_x86.exe).
 
 #### Why is a player missing from the Player List when I have just 1 demo with that player?
-Player List only displays players with more than 1 demo. Headshot Box computes stats for all the players in the demos, so the list would be pretty big if it would list all of them (eg. if you solo queue in MM for 100 matches there should be ~1000 players in the list)
+Player List only displays players with more than 1 demo by default. You can change this in Settings -> UI Options.
 
 #### Does it work with POV demos?
 No.
