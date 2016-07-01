@@ -27,4 +27,3 @@ I don't know if it's possible to send playdemo commands (or any other request) t
 
 #### Watch button doesn't work on Linux?
 * The watch button doesn't work for demo file names that contain the '~' char (gets expanded to the home dir) or spaces (sometimes it works, sometimes it doesnt. volvo pls)
-* Highlights don't work on linux ([volvo pls](https://github.com/ValveSoftware/Counter-Strike-Global-Offensive/issues/89))
