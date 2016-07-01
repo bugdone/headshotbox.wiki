@@ -23,7 +23,7 @@ See [#65 (comment)](https://github.com/bugdone/headshotbox/issues/65#issuecommen
 HeadshotBox counts all assists displayed in death notices. Valve awards assists more easily than ESEA (ie. you need to deal less damage to get it).
 
 #### Why do the watch buttons work only when CS:GO is closed?
-I don't know if it's possible to send playdemo commands (or any other request) to a CS:GO instance.
+I don't know if it's possible to send playdemo commands (or any other request) to a CS:GO instance. As a workaround, you can have HeadshotBox kill csgo everytime you click the watch button in Settings -> Demo Playback.
 
 #### Watch button doesn't work on Linux?
 * The watch button doesn't work for demo file names that contain the '~' char (gets expanded to the home dir) or spaces (sometimes it works, sometimes it doesnt. volvo pls)
