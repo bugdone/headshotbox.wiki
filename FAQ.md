@@ -28,6 +28,6 @@ I don't know if it's possible to send playdemo commands (or any other request) t
 #### Watch button doesn't work on Linux?
 * The watch button doesn't work for demo file names that contain the '~' char (gets expanded to the home dir) or spaces (sometimes it works, sometimes it doesnt. volvo pls)
 
-#### Linux, error - demoinfogo, No such file or 
+#### Linux, error - demoinfogo, No such file or directory
 * `sudo dpkg --add-architecture i386`
 * `sudo apt-get install -y libc6-i386`
