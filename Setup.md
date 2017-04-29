@@ -28,6 +28,6 @@ Both files are located in $XDG_CONFIG_HOME/headshotbox. If $XDG_CONFIG_HOME is n
 * _Linux_ /home/\<user>/.config/headshotbox/
 
 ### Linux - Common errors
-If you get **_"/home/user/headshotbox/demoinfogo": error=2, No such file or directory_** you need to:
+If you get **_"/home/\<user>/headshotbox/demoinfogo": error=2, No such file or directory_** you need to:
 * `sudo dpkg --add-architecture i386`
 * `sudo apt-get install -y libc6-i386`
