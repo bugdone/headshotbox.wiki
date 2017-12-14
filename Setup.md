@@ -1,5 +1,7 @@
 ### Installing
 
+**Linux users: Remember to make both headshotbox.sh and demoinfogo to executables.**
+
 Extract the zip, run _headshotbox.bat_/_headshotbox.sh_ (don't close this window, otherwise the following link will stop working). Then go to http://127.0.0.1:4000.
 
 You should see an empty Player List. Go to Settings and edit the Demo directory. Click Update.
