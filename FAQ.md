@@ -13,7 +13,7 @@ Player List only displays players with more than 1 demo by default. You can chan
 #### Does it work with POV demos?
 No.
 
-#### Does it work with Valve/ESEA/FACEIT/CEVO demos?
+#### Does it work with Valve/ESEA/FACEIT/CEVO/Gamers Club demos?
 Yep. CEVO is barely really tested though.
 
 #### Why I'm getting "Unknown demo type" when trying to parse demos?
